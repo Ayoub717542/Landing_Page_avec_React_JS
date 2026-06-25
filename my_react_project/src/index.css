@@ -92,6 +92,13 @@ transform:translateY(-2px);
   height: auto;
   border-radius: 10%;
 }
+.hero-text h1{
+    margin-bottom: 1rem;
+}
+
+.hero-text p{
+    margin-bottom: 2rem;
+}
 
 footer{
   text-align: center;
