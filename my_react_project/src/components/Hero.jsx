@@ -1,8 +1,8 @@
 import heroBg from "../assets/bg.jpg";
 function Hero(){
     return(
-    <section className="hero" style={{ backgroundImage: `url(${heroBg})` }}>
-<div className="hero-text">
+    <section id="hero" className="hero" style={{ backgroundImage: `url(${heroBg})` }}>
+<div  className="hero-text">
         <h1>
           Data to enrich your <br />
           online business
