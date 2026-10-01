@@ -6,6 +6,9 @@ import Testimonials from "./components/Testimonials.jsx";
 import Features from "./components/Features.jsx";
 import Hero from "./components/Hero.jsx";
 function App() {
+  // vite
+  // webpack
+  // bundling
  return(
    <>
       <Header />

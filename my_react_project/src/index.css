@@ -218,7 +218,7 @@ body.dark-mode aside {
 body.dark-mode img {
    filter: brightness(.95) contrast(1.03);
   }
-body.dark-mode .btn,
+   .btn,
 body.dark-mode .cta-btn,
 body.dark-mode .btn-filled { 
   color: var(--text); 
